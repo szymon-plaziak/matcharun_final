@@ -877,6 +877,12 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 113277672282883418, guid: 75101285599d5ab4dabb770699ec94f5,
+        type: 3}
+      propertyPath: roadSection
+      value: 
+      objectReference: {fileID: 358393400593781560, guid: ba01f887c53ba1944a277237bb967347,
+        type: 3}
     - target: {fileID: 113277672282883422, guid: 75101285599d5ab4dabb770699ec94f5,
         type: 3}
       propertyPath: m_RootOrder
